@@ -19,7 +19,7 @@ Standalone Jetpack Compose for TV + hardened Chromium `WebView` client deliverin
 
 ## Build & Verify
 
-Open the repository root in Android Studio (JDK 17+, Android SDK 35, Gradle 9.1+ / AGP 9.0.1) or build via Gradle:
+Open the repository root in Android Studio (JDK 17+, Android SDK 37, Gradle 9.6+ / AGP 9.5.3) or build via Gradle:
 
 ```bash
 gradle testDebugUnitTest

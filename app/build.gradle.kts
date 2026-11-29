@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.ig.tv"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.ig.tv"
