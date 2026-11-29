@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <path android:pathData="M0,0H320V180H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="320"
+                android:endY="180"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#19102A" android:offset="0" />
+                <item android:color="#2E1128" android:offset="0.55" />
+                <item android:color="#0F0F15" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized camera emblem -->
+    <path
+        android:pathData="M132,52 L188,52 A16,16 0 0 1 204,68 L204,112 A16,16 0 0 1 188,128 L132,128 A16,16 0 0 1 116,112 L116,68 A16,16 0 0 1 132,52 Z"
+        android:strokeWidth="6">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="204"
+                android:endY="128"
+                android:startX="116"
+                android:startY="52"
+                android:type="linear">
+                <item android:color="#833AB4" android:offset="0" />
+                <item android:color="#FD1D1D" android:offset="0.5" />
+                <item android:color="#FCAF45" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:pathData="M160,72 A18,18 0 1 0 160,108 A18,18 0 1 0 160,72 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M185,67 A4,4 0 1 0 185,75 A4,4 0 1 0 185,67 Z" />
+</vector>
