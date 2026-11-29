@@ -27,4 +27,4 @@ gradle assembleDebug
 gradle assembleRelease
 ```
 
-Or use the included [GitHub Actions CI workflow](.github/workflows/android-ci.yml), which automatically runs `testDebugUnitTest` and builds & uploads `app-debug.apk` as a workflow artifact on every push and pull request.
+Or use the included [GitHub Actions CI workflow](.github/workflows/android-ci.yml), which automatically runs `testDebugUnitTest` and builds, signs, verifies, and uploads both `app-debug.apk` and `app-release.apk` as workflow artifacts on every push and pull request. By default CI signs release APKs with a fresh ephemeral keystore (so updating on TV requires uninstalling an earlier ephemeral build unless you configure `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, and `ANDROID_KEY_PASSWORD` repository secrets).
